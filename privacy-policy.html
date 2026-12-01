@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>打卡友之家 · 隐私政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0 auto;
+    max-width: 720px;
+    padding: 32px 20px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    line-height: 1.75;
+    color: #1f3038;
+    background: #f7f1e3;
+  }
+  h1 { font-size: 1.7rem; line-height: 1.3; margin: 0 0 6px; }
+  h2 { font-size: 1.12rem; margin: 30px 0 8px; }
+  p, li { font-size: 1rem; }
+  .meta { color: #6b7280; font-size: .9rem; margin-bottom: 28px; }
+  .card { background: #fffdf7; border: 1px solid rgba(31,48,56,.08); border-radius: 14px; padding: 18px 20px; margin: 14px 0; }
+  a { color: #1f5f8b; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1a1917; color: #ece7db; }
+    .card { background: #24221f; border-color: rgba(255,255,255,.08); }
+    .meta { color: #a1a1aa; }
+    a { color: #8ab8dc; }
+  }
+</style>
+</head>
+<body>
+  <h1>打卡友之家隐私政策</h1>
+  <div class="meta">生效日期：2026 年 12 月 1 日</div>
+
+  <p>打卡友之家（CheckInHelper，以下简称“本 App”）是一款完全离线的本机打卡拍照工具。本政策说明本 App 如何处理你的信息。核心结论是：<strong>本 App 不收集、不传输、不共享任何个人数据。</strong></p>
+
+  <h2>1. 我们收集什么</h2>
+  <div class="card">不收集。本 App 没有账号系统、没有服务器、没有云同步，不包含统计、广告或崩溃上报 SDK，运行时不会发起网络请求。</div>
+
+  <h2>2. 照片与记录存在哪里</h2>
+  <div class="card">
+    <p>打卡照片、打卡时间、说明、请假/休息标记和设置，全部保存在你设备上的 App 沙箱内。</p>
+    <p>照片不会写入系统相册，也不会被上传。为了节省空间，照片会压缩并剥离 GPS/EXIF 信息。</p>
+  </div>
+
+  <h2>3. 系统权限</h2>
+  <ul>
+    <li><strong>相机</strong>：仅用于现场拍摄上下班打卡照片。不申请相册读取或写入权限。</li>
+    <li><strong>通知</strong>：仅用于本地上下班提醒，不涉及远程推送。</li>
+    <li><strong>Face ID / 设备密码</strong>：仅用于解锁 App，生物识别数据由系统处理，本 App 不保存。</li>
+  </ul>
+  <p>以上权限均可在系统设置中关闭；关闭后仍可浏览已有记录。</p>
+
+  <h2>4. 导出与分享</h2>
+  <p>只有你主动使用导出功能时，本 App 才会在本机生成 ZIP/PDF/CSV 文件，并通过系统分享面板交给你。文件去向由你选择，开发者不会收到副本。</p>
+
+  <h2>5. 删除数据</h2>
+  <p>你可以在 App 设置中清空全部打卡数据，或在系统中卸载本 App。删除后没有云端副本可以恢复，建议定期导出 ZIP 备份。</p>
+
+  <h2>6. 儿童隐私</h2>
+  <p>本 App 不面向儿童收集任何个人信息，也不包含广告或第三方追踪。</p>
+
+  <h2>7. 第三方组件</h2>
+  <p>本 App 使用开源库 ZIPFoundation（MIT License）在本机进行 ZIP 压缩/解压。该库不收集数据、不联网。</p>
+
+  <h2>8. 联系我们</h2>
+  <p>如有隐私相关问题，请通过 App Store 产品页的“App 支持”或<a href="support.html">支持页面</a>联系开发者。</p>
+
+  <h2>9. 政策更新</h2>
+  <p>本政策如有变化，会随 App 版本更新并在本页与 App 内同步展示。</p>
+</body>
+</html>
